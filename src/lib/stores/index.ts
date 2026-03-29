@@ -264,6 +264,7 @@ type Config = {
 	license_metadata: any;
 	status: boolean;
 	name: string;
+	logo_url?: string;
 	version: string;
 	default_locale: string;
 	default_models: string;

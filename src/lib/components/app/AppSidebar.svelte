@@ -2,6 +2,7 @@
 	import Tooltip from '$lib/components/common/Tooltip.svelte';
 	import Plus from '$lib/components/icons/Plus.svelte';
 	import { WEBUI_BASE_URL } from '$lib/constants';
+	import { config } from '$lib/stores';
 
 	let selected = '';
 </script>
@@ -10,6 +11,21 @@
 	aria-label="App navigation"
 	class="min-w-[4.5rem] bg-gray-50 dark:bg-gray-950 flex gap-2.5 flex-col pt-8"
 >
+	{#if $config?.logo_url}
+		<div class="flex justify-center mb-1">
+			<Tooltip content="Custom Logo" placement="right">
+				<img
+					src={$config.logo_url}
+					class="size-11 rounded-lg object-contain"
+					alt="custom logo"
+					draggable="false"
+				/>
+			</Tooltip>
+		</div>
+
+		<div class=" border-[1.5px] border-gray-100 dark:border-gray-900 mx-4"></div>
+	{/if}
+
 	<div class="flex justify-center relative">
 		{#if selected === 'home'}
 			<div class="absolute top-0 left-0 flex h-full">
