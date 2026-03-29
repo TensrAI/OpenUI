@@ -131,6 +131,10 @@ if WEBUI_NAME != 'Open WebUI':
 
 WEBUI_FAVICON_URL = 'https://openwebui.com/favicon.png'
 
+# Custom logo URL to display alongside the default logo in the sidebar.
+# Set this environment variable to the URL of your logo image (PNG, SVG, etc.).
+WEBUI_LOGO_URL = os.environ.get('WEBUI_LOGO_URL', '')
+
 TRUSTED_SIGNATURE_KEY = os.environ.get('TRUSTED_SIGNATURE_KEY', '')
 
 ####################################
